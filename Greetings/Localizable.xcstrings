@@ -1,0 +1,89 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "click here" : {
+
+    },
+    "Current Colors:" : {
+
+    },
+    "Duy Le" : {
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lê Khánh Duy"
+          }
+        }
+      }
+    },
+    "English" : {
+
+    },
+    "Explore iOS Swift" : {
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS Swift"
+          }
+        }
+      }
+    },
+    "Globe icon" : {
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Globe icon"
+          }
+        }
+      }
+    },
+    "Greetings" : {
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chào bạn"
+          }
+        }
+      }
+    },
+    "Hello there" : {
+      "localizations" : {
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rất vui"
+          }
+        }
+      }
+    },
+    "Horizontal" : {
+
+    },
+    "Message 1" : {
+
+    },
+    "Message 2" : {
+
+    },
+    "Message 3" : {
+
+    },
+    "Parent View Controls" : {
+
+    },
+    "Random All" : {
+
+    },
+    "Reset Colors" : {
+
+    },
+    "Vietnamese" : {
+
+    }
+  },
+  "version" : "1.1"
+}
